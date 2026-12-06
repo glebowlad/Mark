@@ -5873,6 +5873,7 @@ GameObject:
   - component: {fileID: 1262910913}
   - component: {fileID: 1262910912}
   - component: {fileID: 1262910911}
+  - component: {fileID: 1262910914}
   m_Layer: 0
   m_Name: Camera
   m_TagString: Untagged
@@ -5921,7 +5922,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 60
+  field of view: 41.713615
   orthographic: 0
   orthographic size: 5
   m_Depth: 0
@@ -5948,12 +5949,27 @@ Transform:
   m_GameObject: {fileID: 1262910910}
   serializedVersion: 2
   m_LocalRotation: {x: -0.00059926684, y: 0.74223363, z: -0.6701407, w: -0.00064885756}
-  m_LocalPosition: {x: 19.602041, y: 50.891926, z: 6.0420337}
+  m_LocalPosition: {x: 19.61, y: 80.27, z: 10.52}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1262910914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1262910910}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 996f227a9f7b26e4094bb6cf327b160e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Speed: 30
+  ScreenBorder: 20
+  SmoothTime: 0.5
 --- !u!1001 &1276668563
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9920,63 +9936,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f24a67ab95976544e918c43285ba0330, type: 3}
---- !u!1001 &9042018478717594612
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 21.21807
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -8.725632
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6923257789837093114, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8051075218595132712, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
-      propertyPath: m_Name
-      value: Turret
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: ddf20bdbc0d840945a954736ade44d0c, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -9988,5 +9947,4 @@ SceneRoots:
   - {fileID: 1262910913}
   - {fileID: 983447741}
   - {fileID: 10737383}
-  - {fileID: 9042018478717594612}
   - {fileID: 1023485149}
