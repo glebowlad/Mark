@@ -74,9 +74,9 @@ Light:
   serializedVersion: 10
   m_Type: 2
   m_Shape: 0
-  m_Color: {r: 0.43867922, g: 0.904489, b: 1, a: 1}
-  m_Intensity: 0.7
-  m_Range: 48.1
+  m_Color: {r: 0.09301472, g: 0, b: 1, a: 1}
+  m_Intensity: 0.73
+  m_Range: 48.07
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 10
@@ -188,7 +188,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: 2100000, guid: 3c93c62606a0ec14a8d84afb28a90a9e, type: 2}
-  - {fileID: 2100000, guid: 6d169b79e554ec146b72e4ba62080655, type: 2}
+  - {fileID: 2100000, guid: b6d9149efe65ef24bbc6cb9e50b0d084, type: 2}
   - {fileID: 2100000, guid: 585d6735ccb1ffb4f9dff3f9ccb8e1f9, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0

@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class CameraControl : MonoBehaviour
 {
+    public float ZoomSpeed = 5f;
     public float Speed = 30f;
     public float ScreenBorder = 5f;
     public float SmoothTime = 0.5f;
@@ -33,6 +34,10 @@ public class CameraControl : MonoBehaviour
         {
             transform.Translate(Vector3.right * Speed * Time.deltaTime, Space.World);
         }
+        float scroll = Input.GetAxis("Mouse ScrollWheel");
+        Vector3 pos = transform.position;
+        pos.y -= scroll * 1000 * ZoomSpeed * Time.deltaTime;
+        transform.position = pos;
         transform.position = Vector3.SmoothDamp(transform.position, targetPos, ref velocity, SmoothTime);
     }
 }
